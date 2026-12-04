@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:STEPHY PAUL | | **Reg. No.:26009610 | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:4/12/26| | **Batch / Section:260DJ166| |
 
 ---
 
